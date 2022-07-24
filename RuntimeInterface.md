@@ -12,7 +12,7 @@ The visualisation window displays the graph, while the control window lets you a
 
 Below you can see an explanation of the different components found in the GUI.
 
-[The satviz user interface](https://user-images.githubusercontent.com/39348311/180600784-3871737c-0a7c-4419-86e8-f54e526da251.png)
+![The satviz user interface](https://user-images.githubusercontent.com/39348311/180600784-3871737c-0a7c-4419-86e8-f54e526da251.png)
 
 1. This is the visualisation window. You can move around by clicking and holding a point with the left mouse button and then moving your mouse. You can also zoom in or out using the scrollwheel. If you ever "get lost" in the visualisation window, use the "Reset Camera" button in the control window.
 2. The control window.
