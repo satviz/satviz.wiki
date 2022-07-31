@@ -1,6 +1,6 @@
 ## Producer
 
-#### Options description
+### Options description
 
     -h, --help
 
@@ -12,7 +12,8 @@ Host address of the target clause consumer.
 
     -P, --port
 
-Port of the target clause consumer. Default: `34312`
+Port of the target clause consumer.
+Default: `34312`
 
     -s, --solver    <solver.so>
 
@@ -28,9 +29,10 @@ Path to DRAT proof, or `-` for standard input.
 
     --no-wait
 
-Start solving immediately. Default: false (producer starts solving only after consumer is ready)
+Start solving immediately, do not wait until consumer is ready.
+Default: `false`
 
-#### Example usage
+### Example usage
 
 Using a live solver:
 
@@ -46,9 +48,9 @@ Using a proof to replay:
 
 The consumer has two modes: external and embedded. In external mode, the consumer waits to receive clauses from a producer that is started externally. In embedded mode, the consumer starts and connects to its own producer. This section describes the options that may be used in each mode.
 
-#### Options description
+### Options description
 
-##### Common options
+#### Common options
 
     -h, --help
 
@@ -60,11 +62,13 @@ Path to a DIMACS CNF instance file. Note that this option is required even in ex
 
     --no-gui
 
-Run the application without the graphical components. Default: `false`
+Run the application without the graphical components.
+Default: `false`
 
     -o, --out       <output.ogv>
 
-Path where the animation is stored. The path should include curly braces to insert a video number. Default: `~/satviz/recordings/<timestamp>video-{}.ogv`
+Path where the animation is stored. The path should include curly braces to insert a video number.
+Default: `~/satviz/recordings/<timestamp>video-{}.ogv`
 
     -b, --buffer    <buffer size>
 
@@ -72,35 +76,40 @@ Initial buffer size. The buffer size determines how many clauses are processed i
 
     -w, --weight    {CONSTANT, RECIPROCAL, EXPONENTIAL}
 
-Weight factor for the edges of added clauses. Default: RECIPROCAL
+Weight factor for the edges of added clauses.
  * `CONSTANT`: All clauses have the same weight.
  * `RECIPROCAL`: The weight of a clause is inversely proportional to its length. (longer clauses have less weight)
  * `EXPONENTIAL`: The weight of a clause is inversely proportional to two to the power of its length. (longer clauses have less weight)
+Default: `RECIPROCAL`
 
     -W, --window    <window size>
 
-Initial heatmap window size. This describes how many of the most recent clauses are used to calculate the heatmap. Default: `1000`
+Initial heatmap window size. This describes how many of the most recent clauses are used to calculate the heatmap.
+Default: `1000`
 
     -c, --colors    <color>
 
-Initial colors for the heatmap gradient (cold color and hot color). For further customization options (edges, background, ...) use a config file. Default: `"#388be8:#ff9139"`
+Initial colors for the heatmap gradient (cold color and hot color). For further customization options (edges, background, ...) use a config file.
+Default: `"#388be8:#ff9139"`
 
     --start-rec
 
-Start recording the animation immediately. Default: `false`
+Start recording the animation immediately.
+Default: `false`
 
     --video-timeout <timeout>
 
-Amount of seconds to record, if `--no-gui` is set. This option is needed because the animation cannot be controlled via the GUI. Default: `60`
+Amount of seconds to record, if `--no-gui` is set. This option is needed because the animation cannot be controlled via the GUI.
+Default: `60`
 
-##### External-mode options
+#### External-mode options
 
     external
 
 To start the consumer in external mode, add `external` after all common options. After this, you may add the following producer options:
  * `-P, --port`
 
-##### Embedded-mode options
+#### Embedded-mode options
 
     embedded        <options>
 
@@ -109,13 +118,13 @@ To start the consumer in embedded mode, add `embedded` after all common options.
  * `-p, --proof`
 Exactly one of these options must be specified. Note that the instance file does not have to be specified twice.
 
-##### Config options
+#### Config options
 
     config          <config.json>
 
 It is possible to load a configuration from a config file. The config file can describe external and embedded modes of operation. All other arguments on the command line will be ignored.
 
-#### Example usage
+### Example usage
 
 Using an external producer:
 
