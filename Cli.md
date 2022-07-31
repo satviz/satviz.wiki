@@ -12,7 +12,7 @@ Host address of the target clause consumer.
 
     -P, --port
 
-Port of the target clause consumer.
+Port of the target clause consumer.\
 Default: `34312`
 
     -s, --solver    <solver.so>
@@ -29,7 +29,7 @@ Path to DRAT proof, or `-` for standard input.
 
     --no-wait
 
-Start solving immediately, do not wait until consumer is ready.
+Start solving immediately, do not wait until consumer is ready.\
 Default: `false`
 
 ### Example usage
@@ -62,12 +62,12 @@ Path to a DIMACS CNF instance file. Note that this option is required even in ex
 
     --no-gui
 
-Run the application without the graphical components.
+Run the application without the graphical components.\
 Default: `false`
 
     -o, --out       <output.ogv>
 
-Path where the animation is stored. The path should include curly braces to insert a video number.
+Path where the animation is stored. The path should include curly braces to insert a video number.\
 Default: `~/satviz/recordings/<timestamp>video-{}.ogv`
 
     -b, --buffer    <buffer size>
@@ -80,26 +80,27 @@ Weight factor for the edges of added clauses.
  * `CONSTANT`: All clauses have the same weight.
  * `RECIPROCAL`: The weight of a clause is inversely proportional to its length. (longer clauses have less weight)
  * `EXPONENTIAL`: The weight of a clause is inversely proportional to two to the power of its length. (longer clauses have less weight)
+
 Default: `RECIPROCAL`
 
     -W, --window    <window size>
 
-Initial heatmap window size. This describes how many of the most recent clauses are used to calculate the heatmap.
+Initial heatmap window size. This describes how many of the most recent clauses are used to calculate the heatmap.\
 Default: `1000`
 
     -c, --colors    <color>
 
-Initial colors for the heatmap gradient (cold color and hot color). For further customization options (edges, background, ...) use a config file.
+Initial colors for the heatmap gradient (cold color and hot color). For further customization options (edges, background, ...) use a config file.\
 Default: `"#388be8:#ff9139"`
 
     --start-rec
 
-Start recording the animation immediately.
+Start recording the animation immediately.\
 Default: `false`
 
     --video-timeout <timeout>
 
-Amount of seconds to record, if `--no-gui` is set. This option is needed because the animation cannot be controlled via the GUI.
+Amount of seconds to record, if `--no-gui` is set. This option is needed because the animation cannot be controlled via the GUI.\
 Default: `60`
 
 #### External-mode options
@@ -116,6 +117,7 @@ To start the consumer in external mode, add `external` after all common options.
 To start the consumer in embedded mode, add `embedded` after all common options. After this, you may add the following producer options:
  * `-s, --solver`
  * `-p, --proof`
+
 Exactly one of these options must be specified. Note that the instance file does not have to be specified twice.
 
 #### Config options
