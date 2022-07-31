@@ -124,7 +124,8 @@ Exactly one of these options must be specified. Note that the instance file does
 
     config          <config.json>
 
-It is possible to load a configuration from a config file. The config file can describe external and embedded modes of operation. All other arguments on the command line will be ignored.
+It is possible to load a configuration from a config file. The config file can describe external and embedded modes of operation. All other arguments on the command line will be ignored.\
+You can create a config file by clicking on the **_Save Settings_** Button in the configuration GUI window.
 
 ### Example usage
 
