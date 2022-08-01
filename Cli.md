@@ -107,14 +107,14 @@ Default: `60`
 
     external
 
-To start the consumer in external mode, add `external` after all common options. After this, you may add the following producer options:
+To start the consumer in external mode, add `external` after the common options. After this, you may add the following producer options:
  * `-P, --port`
 
 #### Embedded-mode options
 
     embedded        <options>
 
-To start the consumer in embedded mode, add `embedded` after all common options. After this, you may add the following producer options:
+To start the consumer in embedded mode, add `embedded` after the common options. After this, you may add the following producer options:
  * `-s, --solver`
  * `-p, --proof`
 
