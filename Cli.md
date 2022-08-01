@@ -74,7 +74,7 @@ Default: `~/satviz/recordings/<timestamp>video-{}.ogv`
 
 Initial buffer size. The buffer size determines how many clauses are processed in each frame.
 
-    -w, --weight    {CONSTANT, RECIPROCAL, EXPONENTIAL}
+    -w, --weight    <CONSTANT, RECIPROCAL, EXPONENTIAL>
 
 Weight factor for the edges of added clauses.
  * `CONSTANT`: All clauses have the same weight.
